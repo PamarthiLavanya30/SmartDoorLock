@@ -1,0 +1,83 @@
+/* Reset Password Page Styles */
+.reset-password-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background-color: #f2f7fc;
+    font-family: 'Arial', sans-serif;
+  }
+  
+  .reset-password-box {
+    background: #fff;
+    padding: 30px 40px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 400px;
+  }
+  
+  .reset-password-box h2 {
+    font-size: 24px;
+    color: #333;
+    margin-bottom: 20px;
+  }
+  
+  .form-group {
+    margin-bottom: 20px;
+  }
+  
+  .form-group label {
+    font-weight: 600;
+    color: #555;
+    display: block;
+    margin-bottom: 8px;
+  }
+  
+  .form-group input {
+    width: 100%;
+    padding: 12px;
+    border-radius: 8px;
+    border: 1px solid #ddd;
+    font-size: 16px;
+    background-color: #f9f9f9;
+    transition: border-color 0.3s ease-in-out;
+  }
+  
+  .form-group input:focus {
+    border-color: #ff6b6b;
+    background-color: #fff;
+    outline: none;
+  }
+  
+  .submit-button {
+    width: 100%;
+    padding: 14px;
+    background-color: #ff6b6b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease-in-out;
+  }
+  
+  .submit-button:hover {
+    background-color: #ff3b3b;
+  }
+  
+  .submit-button:active {
+    background-color: #e63636;
+  }
+  
+  @media screen and (max-width: 500px) {
+    .reset-password-box {
+      padding: 20px;
+      max-width: 350px;
+    }
+  
+    .reset-password-box h2 {
+      font-size: 22px;
+    }
+  }
+  
